@@ -49,11 +49,11 @@ export const STATS = [
 export const EVENTS = [
     {
         date: "Sun, 04 Feb",
-        title: "Saturday Fair / Great Hall, Brockway Community College",
+        title: "Saturday Fair / Great Hall, St. Gyaviira High School",
     },
     {
         date: "Sun, 20 May",
-        title: "Spring Open House / Great Hall, Brockway Community College",
+        title: "Spring Open House / Great Hall, St. Gyaviira High School",
     }
 ];
 

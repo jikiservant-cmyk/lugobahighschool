@@ -30,8 +30,7 @@ export function Footer() {
 
         <div className="mt-12 border-t border-accent-foreground/20 pt-8 text-center text-sm text-accent-foreground/70">
           <p>
-            &copy; {currentYear} by Brockway Community College. Powered and
-            secured by Wix
+            &copy; {currentYear} by St. Gyaviira High School.
           </p>
         </div>
       </div>
