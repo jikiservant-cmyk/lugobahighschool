@@ -69,6 +69,14 @@ export function Footer() {
               </li>
               <li>
                 <Link
+                  href="#gallery"
+                  className="text-primary-foreground/80 transition-colors hover:text-primary-foreground"
+                >
+                  Gallery
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="#contact"
                   className="text-primary-foreground/80 transition-colors hover:text-primary-foreground"
                 >
