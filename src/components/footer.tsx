@@ -61,18 +61,18 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="#announcements"
+                  href="#events"
                   className="text-primary-foreground/80 transition-colors hover:text-primary-foreground"
                 >
-                  Announcements
+                  Events
                 </Link>
               </li>
               <li>
                 <Link
-                  href="#ai-suggester"
+                  href="#contact"
                   className="text-primary-foreground/80 transition-colors hover:text-primary-foreground"
                 >
-                  AI Assistant
+                  Contact
                 </Link>
               </li>
             </ul>

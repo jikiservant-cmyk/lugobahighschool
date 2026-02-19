@@ -18,7 +18,7 @@ export function Header() {
         </Link>
         <nav className="hidden items-center gap-6 text-sm font-medium md:flex">
           <Link
-            href="#"
+            href="/"
             className="font-semibold text-primary transition-colors hover:text-primary/90"
           >
             Home
@@ -36,13 +36,13 @@ export function Header() {
             Faculty & Staff
           </Link>
           <Link
-            href="#ai-suggester"
+            href="#"
             className="text-foreground/70 transition-colors hover:text-foreground"
           >
             Apply & Enroll
           </Link>
           <Link
-            href="#"
+            href="#events"
             className="text-foreground/70 transition-colors hover:text-foreground"
           >
             Events

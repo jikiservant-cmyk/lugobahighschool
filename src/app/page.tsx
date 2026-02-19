@@ -2,6 +2,8 @@ import { Header } from '@/components/header';
 import { HeroSection } from '@/components/hero-section';
 import { AboutSection } from '@/components/about-section';
 import { Footer } from '@/components/footer';
+import { StatsSection } from '@/components/stats-section';
+import { EventsSection } from '@/components/events-section';
 
 export default function Home() {
   return (
@@ -10,6 +12,8 @@ export default function Home() {
       <main className="flex-grow">
         <HeroSection />
         <AboutSection />
+        <StatsSection />
+        <EventsSection />
       </main>
       <Footer />
     </div>

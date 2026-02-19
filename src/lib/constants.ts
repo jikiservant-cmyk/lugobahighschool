@@ -44,3 +44,21 @@ export const CONTACT_INFO = {
     phone: "+1 (234) 567-890",
     email: "contact@stgyaviira.edu"
 }
+
+export const STATS = [
+    { label: "Student Teacher Ratio", value: "15:1" },
+    { label: "Job Placement", value: "95%" },
+    { label: "Graduate Students", value: "1M" },
+    { label: "Degree Transfer", value: "100K" }
+];
+
+export const EVENTS = [
+    {
+        date: "Sun, 04 Feb",
+        title: "Saturday Fair / Great Hall, Brockway Community College",
+    },
+    {
+        date: "Sun, 20 May",
+        title: "Spring Open House / Great Hall, Brockway Community College",
+    }
+];
