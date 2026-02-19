@@ -6,7 +6,7 @@ export function EventsSection() {
     <section id="events" className="py-16 md:py-24 bg-white">
       <div className="container mx-auto px-4">
         <div className="mb-12">
-            <h2 className="font-headline text-3xl font-bold text-secondary">
+            <h2 className="font-headline text-3xl font-bold text-primary">
                 Upcoming Events
             </h2>
             <div className="mt-2 h-1 w-20 bg-primary"></div>

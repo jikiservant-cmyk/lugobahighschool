@@ -7,10 +7,10 @@ export function StatsSection() {
         <div className="grid grid-cols-2 gap-8 text-center md:grid-cols-4">
           {STATS.map((stat, index) => (
             <div key={index} className="flex flex-col items-center">
-              <p className="text-sm font-semibold uppercase tracking-wider text-secondary">
+              <p className="text-sm font-semibold uppercase tracking-wider text-muted-foreground">
                 {stat.label}
               </p>
-              <p className="font-headline text-5xl font-bold text-secondary md:text-7xl">
+              <p className="font-headline text-5xl font-bold text-primary md:text-7xl">
                 {stat.value}
               </p>
             </div>
