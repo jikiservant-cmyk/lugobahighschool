@@ -97,3 +97,36 @@ export const PROGRAMS = [
     { id: 20, title: "BAM (Biology, Agriculture, Mathematics)", level: "A-Level", category: "Sciences" },
     { id: 21, title: "BCFN (Biology, Chemistry, Food & Nutrition)", level: "A-Level", category: "Sciences" }
 ];
+
+export const ACADEMIC_OPTIONS = [
+    {
+      title: 'Online Education',
+      description: "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click \"Edit Text\" or double click me to add your own content and make changes to the font. I'm a great place for you to tell a story and let your users know a little more about you.",
+      icon: 'Laptop'
+    },
+    {
+      title: 'Degrees',
+      description: "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click \"Edit Text\" or double click me to add your own content and make changes to the font. I'm a great place for you to tell a story and let your users know a little more about you.",
+      icon: 'GraduationCap'
+    },
+    {
+      title: 'Certificates',
+      description: "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click \"Edit Text\" or double click me to add your own content and make changes to the font. I'm a great place for you to tell a story and let your users know a little more about you.",
+      icon: 'Award'
+    },
+    {
+      title: 'Transfer Opportunity',
+      description: "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click \"Edit Text\" or double click me to add your own content and make changes to the font. I'm a great place for you to tell a story and let your users know a little more about you.",
+      icon: 'Globe'
+    },
+    {
+      title: 'Career Training',
+      description: "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click \"Edit Text\" or double click me to add your own content and make changes to the font. I'm a great place for you to tell a story and let your users know a little more about you.",
+      icon: 'Briefcase'
+    },
+    {
+      title: 'Community Opportunities',
+      description: "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click \"Edit Text\" or double click me to add your own content and make changes to the font. I'm a great place for you to tell a story and let your users know a little more about you.",
+      icon: 'MessageSquare'
+    }
+  ];

@@ -5,13 +5,31 @@ import { Footer } from '@/components/footer';
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
-import { PROGRAMS } from '@/lib/constants';
+import { PROGRAMS, ACADEMIC_OPTIONS } from '@/lib/constants';
 import {
   Accordion,
   AccordionContent,
   AccordionItem,
   AccordionTrigger,
 } from '@/components/ui/accordion';
+import {
+  Award,
+  Briefcase,
+  Globe,
+  GraduationCap,
+  Laptop,
+  MessageSquare,
+  type LucideIcon,
+} from 'lucide-react';
+
+const iconMap: { [key: string]: LucideIcon } = {
+  Laptop,
+  GraduationCap,
+  Award,
+  Globe,
+  Briefcase,
+  MessageSquare,
+};
 
 function AcademicsHero() {
   const heroImage = PlaceHolderImages.find((img) => img.id === 'school-hero');
@@ -148,6 +166,42 @@ function ProgramsSection() {
   );
 }
 
+function AcademicOptionsSection() {
+  return (
+    <section className="bg-white py-16 md:py-24">
+      <div className="container mx-auto px-4">
+        <div className="mb-16 text-center">
+          <h2 className="font-headline text-3xl font-bold text-primary md:text-4xl">
+            Our Academic Options
+          </h2>
+        </div>
+        <div className="grid grid-cols-1 gap-x-12 gap-y-16 md:grid-cols-3">
+          {ACADEMIC_OPTIONS.map((option) => {
+            const Icon = iconMap[option.icon];
+            return (
+              <div key={option.title} className="flex items-start gap-4">
+                {Icon && (
+                  <div className="mt-1">
+                    <Icon className="h-7 w-7 text-destructive" />
+                  </div>
+                )}
+                <div>
+                  <h3 className="text-xl font-bold text-destructive">
+                    {option.title}
+                  </h3>
+                  <p className="mt-2 text-muted-foreground">
+                    {option.description}
+                  </p>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 export default function AcademicsPage() {
   return (
     <div className="flex flex-col min-h-screen">
@@ -155,6 +209,7 @@ export default function AcademicsPage() {
       <main>
         <AcademicsHero />
         <ProgramsSection />
+        <AcademicOptionsSection />
       </main>
       <Footer />
     </div>
