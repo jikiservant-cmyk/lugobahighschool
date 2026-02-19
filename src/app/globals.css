@@ -119,13 +119,13 @@
 
   /* Modern Nav Link Animations */
   .modern-nav-link {
-    @apply relative px-1 py-2 text-foreground/70 transition-all duration-200 ease-in-out;
+    @apply relative px-1 py-2 font-medium text-foreground/70 transition-all duration-200 ease-in-out;
     text-decoration: none;
   }
 
   .modern-nav-link:hover,
   .modern-nav-link:focus-visible {
-    @apply text-primary scale-105 shadow-md;
+    @apply text-primary;
     outline: none;
   }
   
@@ -156,5 +156,21 @@
 
   .modern-nav-link.active-page::after {
     transform: scaleX(1);
+  }
+
+  /* CTA Link Style */
+  .cta-link {
+    @apply text-destructive font-bold;
+  }
+  .cta-link:hover,
+  .cta-link:focus-visible {
+    @apply text-destructive/80;
+  }
+  .cta-link.active-page,
+  .cta-link:hover {
+    @apply text-destructive/80;
+  }
+  .cta-link::after {
+    @apply bg-destructive;
   }
 }

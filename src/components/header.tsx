@@ -38,14 +38,18 @@ export function Header() {
             </p>
           </div>
         </Link>
-        <nav className="hidden items-center gap-6 text-sm font-medium md:flex">
+        <nav className="hidden items-center gap-6 text-sm md:flex">
           {navLinks.map((link) => {
             const isActive = pathname === link.href;
             return (
               <Link
                 key={link.label}
                 href={link.href}
-                className={cn('modern-nav-link', { 'active-page': isActive })}
+                className={cn(
+                  'modern-nav-link',
+                  { 'active-page': isActive },
+                  { 'cta-link': link.label === 'Apply & Enroll' }
+                )}
               >
                 {link.label}
               </Link>
@@ -78,7 +82,13 @@ export function Header() {
                     <SheetClose asChild key={link.label}>
                       <Link
                         href={link.href}
-                        className="text-lg font-medium text-foreground/80 transition-colors hover:text-primary"
+                        className={cn(
+                          'text-lg font-medium text-foreground/80 transition-colors hover:text-primary',
+                          {
+                            'text-destructive hover:text-destructive/80':
+                              link.label === 'Apply & Enroll',
+                          }
+                        )}
                       >
                         {link.label}
                       </Link>
