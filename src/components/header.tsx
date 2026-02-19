@@ -19,43 +19,43 @@ export function Header() {
         <nav className="hidden items-center gap-6 text-sm font-medium md:flex">
           <Link
             href="/"
-            className="font-semibold text-primary transition-colors hover:text-primary/90"
+            className="scroll-trigger animate-underline-slide font-semibold text-primary transition-colors hover:text-primary/90"
           >
             Home
           </Link>
           <Link
             href="#"
-            className="text-foreground/70 transition-colors hover:text-foreground"
+            className="scroll-trigger animate-underline-slide text-foreground/70 transition-colors hover:text-foreground"
           >
             Academics
           </Link>
           <Link
             href="#"
-            className="text-foreground/70 transition-colors hover:text-foreground"
+            className="scroll-trigger animate-underline-slide text-foreground/70 transition-colors hover:text-foreground"
           >
             Faculty & Staff
           </Link>
           <Link
             href="#"
-            className="text-foreground/70 transition-colors hover:text-foreground"
+            className="scroll-trigger animate-underline-slide text-foreground/70 transition-colors hover:text-foreground"
           >
             Apply & Enroll
           </Link>
           <Link
             href="#events"
-            className="text-foreground/70 transition-colors hover:text-foreground"
+            className="scroll-trigger animate-underline-slide text-foreground/70 transition-colors hover:text-foreground"
           >
             Events
           </Link>
           <Link
             href="#"
-            className="text-foreground/70 transition-colors hover:text-foreground"
+            className="scroll-trigger animate-underline-slide text-foreground/70 transition-colors hover:text-foreground"
           >
             Campus Life
           </Link>
           <Link
             href="#contact"
-            className="text-foreground/70 transition-colors hover:text-foreground"
+            className="scroll-trigger animate-underline-slide text-foreground/70 transition-colors hover:text-foreground"
           >
             Contact
           </Link>

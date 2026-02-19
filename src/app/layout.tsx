@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
+import { ScrollAnimator } from '@/components/scroll-animator';
 
 export const metadata: Metadata = {
   title: 'Gyaviira Connect',
@@ -26,6 +27,7 @@ export default function RootLayout({
         />
       </head>
       <body className="font-body bg-background text-foreground antialiased">
+        <ScrollAnimator />
         {children}
         <Toaster />
       </body>

@@ -92,6 +92,12 @@ export default {
           from: { opacity: '0', transform: 'translateY(10px)' },
           to: { opacity: '1', transform: 'translateY(0)' },
         },
+        'bounce-in': {
+          '0%': { opacity: '0', transform: 'translateY(30px)' },
+          '60%': { opacity: '1', transform: 'translateY(-10px)' },
+          '80%': { transform: 'translateY(5px)' },
+          '100%': { transform: 'translateY(0)' },
+        },
       },
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',

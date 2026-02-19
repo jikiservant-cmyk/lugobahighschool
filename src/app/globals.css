@@ -70,3 +70,62 @@
     @apply bg-background text-foreground;
   }
 }
+
+@layer utilities {
+  /* Scroll-triggered animations */
+
+  /* 1. Paragraph Fade-In */
+  .animate-fade-in-up {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 1s ease-out 0.2s, transform 1s ease-out 0.2s;
+  }
+  .animate-fade-in-up.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* 2. Button Bounce */
+  .animate-bounce-in {
+    opacity: 0;
+  }
+  .animate-bounce-in.is-visible {
+    animation: bounce-in 0.8s ease-out 0.5s forwards;
+  }
+
+  /* 3. Link Underline Slide */
+  .animate-underline-slide {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-position: 0% 100%;
+    background-repeat: no-repeat;
+    background-size: 0% 2px;
+    transition: background-size 0.6s ease-out 0.3s;
+  }
+  .animate-underline-slide.is-visible {
+    background-size: 100% 2px;
+  }
+
+  /* 4. Text Highlight Sweep */
+  .animate-highlight-sweep {
+    background: linear-gradient(to right, hsl(var(--primary) / 0.2), hsl(var(--primary) / 0.2) 50%, transparent 50%);
+    background-size: 200% 100%;
+    background-position: 100%;
+    transition: background-position 1s ease-out 0.4s;
+  }
+  .animate-highlight-sweep.is-visible {
+    background-position: 0%;
+  }
+
+  /* 5. Fade-Up List Items */
+  .animate-list-item-fade-up {
+    opacity: 0;
+    transform: translateY(20px);
+    transition-property: opacity, transform;
+    transition-duration: 0.7s;
+    transition-timing-function: ease-out;
+  }
+  .animate-list-item-fade-up.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

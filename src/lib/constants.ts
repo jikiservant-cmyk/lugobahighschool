@@ -56,3 +56,16 @@ export const EVENTS = [
         title: "Spring Open House / Great Hall, Brockway Community College",
     }
 ];
+
+export const ANNOUNCEMENTS = [
+    {
+        title: "Mid-Term Exams Schedule",
+        date: "Mon, 12 Feb",
+        description: "The schedule for the upcoming mid-term examinations has been released. Please check the student portal for details."
+    },
+    {
+        title: "Annual Sports Day",
+        date: "Fri, 23 Feb",
+        description: "Get ready for the Annual Sports Day! Events will include track and field, team sports, and much more. Sign up now."
+    }
+];
