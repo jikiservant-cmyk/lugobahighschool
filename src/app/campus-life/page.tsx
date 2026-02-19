@@ -8,6 +8,7 @@ import {
   type ImagePlaceholder,
 } from '@/lib/placeholder-images';
 import { STUDENT_SERVICES } from '@/lib/constants';
+import { ContactSection } from '@/components/contact-section';
 
 function CampusLifeHero() {
   const heroImage = PlaceHolderImages.find(
@@ -113,6 +114,7 @@ export default function CampusLifePage() {
         <CampusLifeHero />
         <CampusGallerySection />
         <StudentServicesSection />
+        <ContactSection />
       </main>
       <Footer />
     </div>
