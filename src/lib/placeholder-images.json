@@ -7,6 +7,48 @@
       "imageHint": "diverse students"
     },
     {
+      "id": "faculty-hero",
+      "description": "A group of professional educators in a school hallway",
+      "imageUrl": "https://images.unsplash.com/photo-1577896851231-70ef18881754?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxlZHVjYXRvcnN8ZW58MHx8fHwxNzE4ODg4MjU5fDA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "educators team"
+    },
+    {
+      "id": "faculty-1",
+      "description": "Portrait of a smiling male teacher",
+      "imageUrl": "https://images.unsplash.com/photo-1557862921-37829c790f19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYWxlJTIwdGVhY2hlcnxlbnwwfHx8fDE3NzE1MDkyOTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "male teacher"
+    },
+    {
+      "id": "faculty-2",
+      "description": "Portrait of a smiling female teacher",
+      "imageUrl": "https://images.unsplash.com/photo-1489278353717-f64c6ee8a4d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmZW1hbGUlMjB0ZWFjaGVyfGVufDB8fHx8MTc3MTUwOTI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "female teacher"
+    },
+    {
+      "id": "faculty-3",
+      "description": "Portrait of a professional-looking man",
+      "imageUrl": "https://images.unsplash.com/photo-1662013606299-b8ff0a34efc0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYWxlJTIwcHJvZmVzc2lvbmFsfGVufDB8fHx8MTc3MTQ4NjEzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "male professional"
+    },
+    {
+      "id": "faculty-4",
+      "description": "Portrait of a friendly woman",
+      "imageUrl": "https://images.unsplash.com/photo-1576094117939-d71b1195ab7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZnJpZW5kbHklMjB3b21hbnxlbnwwfHx8fDE3NzE1MDkyOTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "friendly woman"
+    },
+    {
+      "id": "faculty-5",
+      "description": "Portrait of an experienced female educator",
+      "imageUrl": "https://images.unsplash.com/photo-1758522275031-70ea3febfa2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxleHBlcmllbmNlZCUyMGVkdWNhdG9yfGVufDB8fHx8MTc3MTUwOTI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "experienced educator"
+    },
+    {
+      "id": "faculty-6",
+      "description": "Portrait of a male staff member",
+      "imageUrl": "https://images.unsplash.com/photo-1594361823867-d45c7fbe7438?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYWxlJTIwc3RhZmZ8ZW58MHx8fHwxNzcxNTA5Mjk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "male staff"
+    },
+    {
       "id": "gallery-student-walking",
       "description": "Student walking on a university campus",
       "imageUrl": "https://images.unsplash.com/photo-1693011726259-cc6b89c90d62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3R1ZGVudCUyMGNhbXB1c3xlbnwwfHx8fDE3NzE0OTc1NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",

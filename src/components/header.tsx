@@ -17,7 +17,7 @@ export function Header() {
   const navLinks = [
     { href: '/', label: 'Home' },
     { href: '/academics', label: 'Academics' },
-    { href: '#faculty-staff', label: 'Faculty & Staff' },
+    { href: '/faculty-and-staff', label: 'Faculty & Staff' },
     { href: '#apply-enroll', label: 'Apply & Enroll' },
     { href: '#events', label: 'Events' },
     { href: '#campus-life', label: 'Campus Life' },

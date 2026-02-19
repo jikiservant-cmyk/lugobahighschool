@@ -53,7 +53,7 @@ export const EVENTS = [
     },
     {
         date: "Sun, 20 May",
-        title: "Spring Open House / Great Hall, St. Gyaviira High School",
+        title: "Open House / Great Hall, St. Gyaviira High School",
     }
 ];
 
@@ -130,3 +130,48 @@ export const ACADEMIC_OPTIONS = [
       icon: 'MessageSquare'
     }
   ];
+
+export const FACULTY_STAFF = [
+    {
+        id: 1,
+        name: 'Dr. Evelyn Reed',
+        title: 'Headmistress',
+        bio: 'With over 20 years of experience in educational leadership, Dr. Reed is dedicated to fostering an environment of academic excellence and personal growth.',
+        imageId: 'faculty-1',
+    },
+    {
+        id: 2,
+        name: 'Mr. Samuel Chen',
+        title: 'Head of Sciences',
+        bio: 'An expert in physics and chemistry, Mr. Chen inspires students to explore the wonders of the natural world through hands-on learning and inquiry.',
+        imageId: 'faculty-2',
+    },
+    {
+        id: 3,
+        name: 'Ms. Maria Garcia',
+        title: 'Head of Arts',
+        bio: 'A passionate advocate for the creative arts, Ms. Garcia nurtures students\' talents in literature, history, and visual arts.',
+        imageId: 'faculty-3',
+    },
+    {
+        id: 4,
+        name: 'Mr. David Lee',
+        title: 'Mathematics Coordinator',
+        bio: 'Mr. Lee makes complex mathematical concepts accessible and engaging, helping students build strong analytical and problem-solving skills.',
+        imageId: 'faculty-4',
+    },
+    {
+        id: 5,
+        name: 'Mrs. Abigail Carter',
+        title: 'Student Counselor',
+        bio: 'Mrs. Carter provides compassionate guidance and support, helping students navigate academic challenges and personal development.',
+        imageId: 'faculty-5',
+    },
+    {
+        id: 6,
+        name: 'Mr. Ben Thompson',
+        title: 'Athletics Director',
+        bio: 'A former professional athlete, Mr. Thompson leads our sports programs, emphasizing teamwork, discipline, and sportsmanship.',
+        imageId: 'faculty-6',
+    },
+];
