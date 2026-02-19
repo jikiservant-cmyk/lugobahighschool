@@ -21,6 +21,7 @@ import {
   MessageSquare,
   type LucideIcon,
 } from 'lucide-react';
+import { ContactSection } from '@/components/contact-section';
 
 const iconMap: { [key: string]: LucideIcon } = {
   Laptop,
@@ -210,6 +211,7 @@ export default function AcademicsPage() {
         <AcademicsHero />
         <ProgramsSection />
         <AcademicOptionsSection />
+        <ContactSection />
       </main>
       <Footer />
     </div>
