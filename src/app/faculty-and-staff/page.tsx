@@ -6,6 +6,7 @@ import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { FACULTY_STAFF, STAFF_MEMBERS } from '@/lib/constants';
 import { Card, CardContent, CardHeader } from '@/components/ui/card';
+import { ContactSection } from '@/components/contact-section';
 
 function FacultyHero() {
   const heroImage = PlaceHolderImages.find((img) => img.id === 'faculty-hero');
@@ -114,6 +115,7 @@ export default function FacultyStaffPage() {
         <FacultyHero />
         <TeamSection />
         <StaffSection />
+        <ContactSection />
       </main>
       <Footer />
     </div>
