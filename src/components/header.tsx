@@ -16,11 +16,11 @@ export function Header() {
   const pathname = usePathname();
   const navLinks = [
     { href: '/', label: 'Home' },
-    { href: '#about', label: 'About' },
-    { href: '#stats', label: 'Stats' },
-    { href: '#announcements', label: 'Announcements' },
+    { href: '#academics', label: 'Academics' },
+    { href: '#faculty-staff', label: 'Faculty & Staff' },
+    { href: '#apply-enroll', label: 'Apply & Enroll' },
     { href: '#events', label: 'Events' },
-    { href: '#gallery', label: 'Gallery' },
+    { href: '#campus-life', label: 'Campus Life' },
     { href: '#contact-form', label: 'Contact' },
   ];
 
