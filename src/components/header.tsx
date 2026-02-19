@@ -16,7 +16,7 @@ export function Header() {
   const pathname = usePathname();
   const navLinks = [
     { href: '/', label: 'Home' },
-    { href: '#academics', label: 'Academics' },
+    { href: '/academics', label: 'Academics' },
     { href: '#faculty-staff', label: 'Faculty & Staff' },
     { href: '#apply-enroll', label: 'Apply & Enroll' },
     { href: '#events', label: 'Events' },
@@ -40,7 +40,7 @@ export function Header() {
         </Link>
         <nav className="hidden items-center gap-6 text-sm font-medium md:flex">
           {navLinks.map((link) => {
-            const isActive = link.href === '/' && pathname === '/';
+            const isActive = pathname === link.href;
             return (
               <Link
                 key={link.label}

@@ -69,3 +69,16 @@ export const ANNOUNCEMENTS = [
         description: "Get ready for the Annual Sports Day! Events will include track and field, team sports, and much more. Sign up now."
     }
 ];
+
+export const PROGRAMS = [
+    { id: 1, title: "Accounting" },
+    { id: 2, title: "Art" },
+    { id: 3, title: "Science" },
+    { id: 4, title: "Business Administration" },
+    { id: 5, title: "Communications" },
+    { id: 6, title: "Computer Science" },
+    { id: 7, title: "Engineering" },
+    { id: 8, title: "Psychology" },
+    { id: 9, title: "Nursing" },
+    { id: 10, title: "Law" },
+];
