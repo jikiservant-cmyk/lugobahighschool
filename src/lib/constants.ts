@@ -175,3 +175,16 @@ export const FACULTY_STAFF = [
         imageId: 'faculty-6',
     },
 ];
+
+export const STAFF_MEMBERS = [
+    { title: 'Academic Coordinator', name: 'Ms. Karen Roberts', email: 'info@mysite.com' },
+    { title: 'Admissions Recruiter', name: 'Mr. Gordon Barton', email: 'info@mysite.com' },
+    { title: 'Financial Aid Specialist', name: 'Ms. Rose Garcia', email: 'info@mysite.com' },
+    { title: 'International Student Services', name: 'Ms. Catherine Rivera', email: 'info@mysite.com' },
+    { title: 'Systems Administrator', name: 'Ms. Irene Sanders', email: 'info@mysite.com' },
+    { title: 'Information Technology Support', name: 'Mr. Charles Rodriguez', email: 'info@mysite.com' },
+    { title: 'Educational Support Services', name: 'Ms. Patricia', email: 'info@mysite.com' },
+    { title: 'Scholarship Programs', name: 'Mr. Jimmy Cain', email: 'info@mysite.com' },
+    { title: 'Information Officer', name: 'Mr. Lewis Ruiz', email: 'info@mysite.com' },
+    { title: 'Administrative Support', name: 'Mr. Jack Rice', email: 'info@mysite.com' },
+];

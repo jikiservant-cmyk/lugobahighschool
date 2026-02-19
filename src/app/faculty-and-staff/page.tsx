@@ -4,7 +4,7 @@ import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { FACULTY_STAFF } from '@/lib/constants';
+import { FACULTY_STAFF, STAFF_MEMBERS } from '@/lib/constants';
 import { Card, CardContent, CardHeader } from '@/components/ui/card';
 
 function FacultyHero() {
@@ -77,6 +77,34 @@ function TeamSection() {
   );
 }
 
+function StaffSection() {
+  return (
+    <section className="bg-white pb-16 md:pb-24">
+      <div className="container mx-auto px-4">
+        <div className="mb-16 text-center">
+          <h2 className="font-headline text-3xl font-bold text-primary md:text-4xl">
+            Our Staff Members
+          </h2>
+          <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
+            I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click "Edit Text" or double click me to add your own content and make changes to the font. I'm a great place for you to tell a story and let your users know a little more about you.
+          </p>
+        </div>
+        <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
+          {STAFF_MEMBERS.map((member) => (
+            <div key={member.name} className="rounded-lg border bg-muted p-6">
+              <p className="text-sm font-medium text-muted-foreground">{member.title}</p>
+              <h3 className="mt-2 text-3xl font-bold leading-tight text-foreground">{member.name}</h3>
+              <a href={`mailto:${member.email}`} className="mt-4 inline-block text-sm font-medium text-destructive hover:text-destructive/80">
+                {member.email}
+              </a>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 
 export default function FacultyStaffPage() {
   return (
@@ -85,6 +113,7 @@ export default function FacultyStaffPage() {
       <main>
         <FacultyHero />
         <TeamSection />
+        <StaffSection />
       </main>
       <Footer />
     </div>
