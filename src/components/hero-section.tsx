@@ -25,7 +25,7 @@ export function HeroSection() {
         </h2>
         <div className="mt-8">
           <Link href="#contact-form">
-            <Button size="lg" className="scroll-trigger animate-bounce-in">APPLY TODAY</Button>
+            <Button variant="destructive" size="lg" className="scroll-trigger animate-bounce-in">APPLY TODAY</Button>
           </Link>
         </div>
       </div>
