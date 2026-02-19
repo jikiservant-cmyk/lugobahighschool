@@ -1,9 +1,17 @@
+'use client';
+
 import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
 import { PROGRAMS } from '@/lib/constants';
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from '@/components/ui/accordion';
 
 function AcademicsHero() {
   const heroImage = PlaceHolderImages.find((img) => img.id === 'school-hero');
@@ -35,62 +43,77 @@ function ProgramsSection() {
 
   return (
     <section className="bg-white py-16 md:py-24">
-      <div className="container mx-auto space-y-16 px-4">
-        <div>
-          <h2 className="font-headline text-3xl font-bold text-primary md:text-4xl mb-8">
-            O-Level Subjects
-          </h2>
-          <div className="grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
-            {oLevelPrograms.map((program) => (
-              <div key={program.id} className="flex flex-col items-start">
-                <div>
-                  <p className="text-4xl font-bold text-foreground">
-                    {String(program.id).padStart(2, '0')}
-                  </p>
-                  <h3 className="mt-2 text-xl font-bold text-foreground">
-                    {program.title}
-                  </h3>
-                </div>
-                <div className="mt-auto pt-4">
-                  <Button
-                    variant="link"
-                    className="p-0 text-destructive hover:text-destructive/80"
-                  >
-                    Learn More
-                  </Button>
-                </div>
+      <div className="container mx-auto px-4">
+        <Accordion
+          type="single"
+          collapsible
+          className="w-full space-y-8"
+          defaultValue="o-level"
+        >
+          <AccordionItem value="o-level">
+            <AccordionTrigger className="py-0 hover:no-underline">
+              <h2 className="font-headline text-3xl font-bold text-primary md:text-4xl">
+                O-Level Subjects
+              </h2>
+            </AccordionTrigger>
+            <AccordionContent>
+              <div className="grid grid-cols-1 gap-x-8 gap-y-12 pt-8 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
+                {oLevelPrograms.map((program) => (
+                  <div key={program.id} className="flex flex-col items-start">
+                    <div>
+                      <p className="text-4xl font-bold text-foreground">
+                        {String(program.id).padStart(2, '0')}
+                      </p>
+                      <h3 className="mt-2 text-xl font-bold text-foreground">
+                        {program.title}
+                      </h3>
+                    </div>
+                    <div className="mt-auto pt-4">
+                      <Button
+                        variant="link"
+                        className="p-0 text-destructive hover:text-destructive/80"
+                      >
+                        Learn More
+                      </Button>
+                    </div>
+                  </div>
+                ))}
               </div>
-            ))}
-          </div>
-        </div>
+            </AccordionContent>
+          </AccordionItem>
 
-        <div>
-          <h2 className="font-headline text-3xl font-bold text-primary md:text-4xl mb-8">
-            A-Level Subjects
-          </h2>
-          <div className="grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
-            {aLevelPrograms.map((program) => (
-              <div key={program.id} className="flex flex-col items-start">
-                <div>
-                  <p className="text-4xl font-bold text-foreground">
-                    {String(program.id).padStart(2, '0')}
-                  </p>
-                  <h3 className="mt-2 text-xl font-bold text-foreground">
-                    {program.title}
-                  </h3>
-                </div>
-                <div className="mt-auto pt-4">
-                  <Button
-                    variant="link"
-                    className="p-0 text-destructive hover:text-destructive/80"
-                  >
-                    Learn More
-                  </Button>
-                </div>
+          <AccordionItem value="a-level">
+            <AccordionTrigger className="py-0 hover:no-underline">
+              <h2 className="font-headline text-3xl font-bold text-primary md:text-4xl">
+                A-Level Subjects
+              </h2>
+            </AccordionTrigger>
+            <AccordionContent>
+              <div className="grid grid-cols-1 gap-x-8 gap-y-12 pt-8 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
+                {aLevelPrograms.map((program) => (
+                  <div key={program.id} className="flex flex-col items-start">
+                    <div>
+                      <p className="text-4xl font-bold text-foreground">
+                        {String(program.id).padStart(2, '0')}
+                      </p>
+                      <h3 className="mt-2 text-xl font-bold text-foreground">
+                        {program.title}
+                      </h3>
+                    </div>
+                    <div className="mt-auto pt-4">
+                      <Button
+                        variant="link"
+                        className="p-0 text-destructive hover:text-destructive/80"
+                      >
+                        Learn More
+                      </Button>
+                    </div>
+                  </div>
+                ))}
               </div>
-            ))}
-          </div>
-        </div>
+            </AccordionContent>
+          </AccordionItem>
+        </Accordion>
       </div>
     </section>
   );
