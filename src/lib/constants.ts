@@ -71,14 +71,29 @@ export const ANNOUNCEMENTS = [
 ];
 
 export const PROGRAMS = [
-    { id: 1, title: "Accounting", level: "A-Level" },
-    { id: 2, title: "Art", level: "A-Level" },
-    { id: 3, title: "Economics", level: "A-Level" },
-    { id: 4, title: "Business Administration", level: "A-Level" },
-    { id: 5, title: "Literature in English", level: "A-Level" },
-    { id: 6, title: "General Science", level: "O-Level" },
-    { id: 7, title: "History", level: "O-Level" },
-    { id: 8, title: "Geography", level: "O-Level" },
-    { id: 9, title: "English Language", level: "O-Level" },
-    { id: 10, title: "Mathematics", level: "O-Level" }
+    { id: 1, title: "General Science", level: "O-Level" },
+    { id: 2, title: "History", level: "O-Level" },
+    { id: 3, title: "Geography", level: "O-Level" },
+    { id: 4, title: "English Language", level: "O-Level" },
+    { id: 5, title: "Mathematics", level: "O-Level" },
+    
+    // A-Level Arts
+    { id: 6, title: "HEG (History, Economics, Geography)", level: "A-Level", category: "Arts" },
+    { id: 7, title: "HED (History, Economics, Divinity)", level: "A-Level", category: "Arts" },
+    { id: 8, title: "LEG (Literature, Economics, Geography)", level: "A-Level", category: "Arts" },
+    { id: 9, title: "LED (Literature, Economics, Divinity)", level: "A-Level", category: "Arts" },
+    { id: 10, title: "DEG (Divinity, Economics, Geography)", level: "A-Level", category: "Arts" },
+    { id: 11, title: "HEL (History, Economics, Literature)", level: "A-Level", category: "Arts" },
+    { id: 12, title: "EAL (Entrepreneurship, Art, Literature)", level: "A-Level", category: "Arts" },
+    { id: 13, title: "AHD (Art, History, Divinity)", level: "A-Level", category: "Arts" },
+    
+    // A-Level Sciences
+    { id: 14, title: "PCB (Physics, Chemistry, Biology)", level: "A-Level", category: "Sciences" },
+    { id: 15, title: "PCM (Physics, Chemistry, Mathematics)", level: "A-Level", category: "Sciences" },
+    { id: 16, title: "PEM (Physics, Economics, Mathematics)", level: "A-Level", category: "Sciences" },
+    { id: 17, title: "BCM (Biology, Chemistry, Mathematics)", level: "A-Level", category: "Sciences" },
+    { id: 18, title: "MEG (Mathematics, Economics, Geography)", level: "A-Level", category: "Sciences" },
+    { id: 19, title: "MEA (Mathematics, Economics, Agriculture)", level: "A-Level", category: "Sciences" },
+    { id: 20, title: "BAM (Biology, Agriculture, Mathematics)", level: "A-Level", category: "Sciences" },
+    { id: 21, title: "BCFN (Biology, Chemistry, Food & Nutrition)", level: "A-Level", category: "Sciences" }
 ];
