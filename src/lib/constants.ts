@@ -16,34 +16,28 @@ export const ABOUT_US_CONTENT = {
     }
 }
 
-export const ANNOUNCEMENTS = [
+export const FOOTER_CONTACTS = [
     {
-        title: "Annual Sports Day 2024",
-        date: "October 25, 2024",
-        description: "Join us for a day of thrilling athletic events and team spirit. All students are encouraged to participate."
+        title: "Registration Office",
+        email: "info@mysite.com",
+        tel: "Tel: 123-456-7890",
     },
     {
-        title: "Parent-Teacher Meeting",
-        date: "November 5, 2024",
-        description: "We invite all parents to discuss their child's progress with our teachers. Your feedback is valuable to us."
+        title: "Admissions Office",
+        email: "info@mysite.com",
+        tel: "Tel: 123-456-7890",
     },
     {
-        title: "Science Fair Submissions",
-        date: "Deadline: November 15, 2024",
-        description: "Unleash your inner scientist! Submit your innovative projects for the annual science fair."
+        title: "Financial Aid Office",
+        email: "info@mysite.com",
+        tel: "Tel: 123-456-7890",
     },
     {
-        title: "Winter Vacation",
-        date: "Starts: December 20, 2024",
-        description: "The school will be closed for winter vacation. We wish everyone a joyful holiday season."
+        title: "International Office",
+        email: "info@mysite.com",
+        tel: "Tel: 123-456-7890",
     }
-]
-
-export const CONTACT_INFO = {
-    address: "123 Education Lane, Knowledge City, 45678",
-    phone: "+1 (234) 567-890",
-    email: "contact@stgyaviira.edu"
-}
+];
 
 export const STATS = [
     { label: "Student Teacher Ratio", value: "15:1" },

@@ -5,8 +5,7 @@ import { Footer } from '@/components/footer';
 import { StatsSection } from '@/components/stats-section';
 import { EventsSection } from '@/components/events-section';
 import { GallerySection } from '@/components/gallery-section';
-import { AnnouncementsSection } from '@/components/announcements-section';
-import { AiSuggestionTool } from '@/components/ai-suggestion-tool';
+import { ContactSection } from '@/components/contact-section';
 
 export default function Home() {
   return (
@@ -18,8 +17,7 @@ export default function Home() {
         <StatsSection />
         <EventsSection />
         <GallerySection />
-        <AnnouncementsSection />
-        <AiSuggestionTool />
+        <ContactSection />
       </main>
       <Footer />
     </div>
