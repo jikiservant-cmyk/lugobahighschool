@@ -11,7 +11,7 @@ export function AboutSection() {
     <section id="about" className="py-16 md:py-24 bg-white">
       <div className="container mx-auto grid grid-cols-1 items-center gap-12 px-4 md:grid-cols-2 lg:gap-20">
         <div className="space-y-5">
-          <h2 className="font-headline text-4xl font-bold text-foreground">
+          <h2 className="font-headline text-4xl font-bold text-foreground uppercase tracking-wider">
             Why st gyaviira high school?
           </h2>
           <p className="scroll-trigger animate-fade-in-up text-lg text-muted-foreground">

@@ -48,7 +48,7 @@ function AcademicsHero() {
       )}
       <div className="absolute inset-0 bg-black/50" />
       <div className="relative z-10 flex h-full flex-col items-center justify-center p-4 text-center text-white">
-        <h1 className="max-w-4xl text-4xl font-extrabold tracking-tight drop-shadow-lg font-headline md:text-7xl">
+        <h1 className="max-w-4xl text-4xl font-extrabold tracking-tight drop-shadow-lg font-headline uppercase tracking-wider md:text-7xl">
           Our Programs
         </h1>
       </div>
@@ -76,7 +76,7 @@ function ProgramsSection() {
         >
           <AccordionItem value="o-level">
             <AccordionTrigger className="py-0 hover:no-underline">
-              <h2 className="font-headline text-3xl font-bold text-primary md:text-4xl">
+              <h2 className="font-headline text-3xl font-bold text-primary uppercase tracking-wider md:text-4xl">
                 O-Level Subjects
               </h2>
             </AccordionTrigger>
@@ -108,7 +108,7 @@ function ProgramsSection() {
 
           <AccordionItem value="a-level">
             <AccordionTrigger className="py-0 hover:no-underline">
-              <h2 className="font-headline text-3xl font-bold text-primary md:text-4xl">
+              <h2 className="font-headline text-3xl font-bold text-primary uppercase tracking-wider md:text-4xl">
                 A-Level Subjects
               </h2>
             </AccordionTrigger>
@@ -172,7 +172,7 @@ function AcademicOptionsSection() {
     <section className="bg-white py-16 md:py-24">
       <div className="container mx-auto px-4">
         <div className="mb-16 text-center">
-          <h2 className="font-headline text-3xl font-bold text-primary md:text-4xl">
+          <h2 className="font-headline text-3xl font-bold text-primary uppercase tracking-wider md:text-4xl">
             Our Academic Options
           </h2>
         </div>

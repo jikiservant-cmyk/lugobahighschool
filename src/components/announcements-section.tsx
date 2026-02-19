@@ -13,7 +13,7 @@ export function AnnouncementsSection() {
     <section id="announcements" className="bg-secondary/50 py-12 md:py-20">
       <div className="container mx-auto px-4">
         <div className="mb-12 text-center">
-          <h2 className="text-3xl font-bold font-headline text-primary md:text-4xl">
+          <h2 className="text-3xl font-bold font-headline text-primary uppercase tracking-wider md:text-4xl">
             Latest Announcements
           </h2>
           <p className="mx-auto mt-2 max-w-3xl text-lg text-foreground/80">
