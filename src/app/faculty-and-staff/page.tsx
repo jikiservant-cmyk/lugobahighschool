@@ -37,10 +37,10 @@ function TeamSection() {
       <div className="container mx-auto px-4">
         <div className="mb-16 text-center">
           <h2 className="font-headline text-3xl font-bold text-primary md:text-4xl">
-            Meet Our Team
+            Our Faculty Members
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
-            Our dedicated team of educators and staff are committed to providing the best learning experience for our students.
+            I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click "Edit Text" or double click me to add your own content and make changes to the font. I'm a great place for you to tell a story and let your users know a little more about you.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
@@ -49,7 +49,7 @@ function TeamSection() {
               (img) => img.id === member.imageId
             );
             return (
-              <Card key={member.id} className="overflow-hidden text-center shadow-lg transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+              <Card key={member.id} className="overflow-hidden text-center shadow-lg">
                 {memberImage && (
                   <CardHeader className="p-0">
                     <div className="relative aspect-square w-full">
@@ -57,7 +57,7 @@ function TeamSection() {
                         src={memberImage.imageUrl}
                         alt={member.name}
                         fill
-                        className="object-cover"
+                        className="object-cover grayscale"
                         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                         data-ai-hint={memberImage.imageHint}
                       />
@@ -67,9 +67,6 @@ function TeamSection() {
                 <CardContent className="p-6">
                   <h3 className="text-xl font-bold text-foreground">{member.name}</h3>
                   <p className="mt-1 font-medium text-destructive">{member.title}</p>
-                  <p className="mt-4 text-sm text-muted-foreground">
-                    {member.bio}
-                  </p>
                 </CardContent>
               </Card>
             );
