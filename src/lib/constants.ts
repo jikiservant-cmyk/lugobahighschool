@@ -48,12 +48,24 @@ export const STATS = [
 
 export const EVENTS = [
     {
-        date: "Sun, 04 Feb",
-        title: "Saturday Fair / Great Hall, St. Gyaviira High School",
+        date: "Thu, 19 Mar",
+        title: "Science Exploration Workshop",
+        location: "St. Gyaviira High School Science Lab"
     },
     {
-        date: "Sun, 20 May",
-        title: "Open House / Great Hall, St. Gyaviira High School",
+        date: "Fri, 27 Mar",
+        title: "Annual Music Fest Extravaganza",
+        location: "St. Gyaviira High School Gymnasium"
+    },
+    {
+        date: "Tue, 07 Apr",
+        title: "Parent-Teacher Conference",
+        location: "Virtual Meeting"
+    },
+    {
+        date: "Sat, 25 Apr",
+        title: "Alumni Homecoming 2026",
+        location: "School Auditorium"
     }
 ];
 

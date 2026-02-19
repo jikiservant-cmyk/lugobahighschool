@@ -3,7 +3,6 @@ import { HeroSection } from '@/components/hero-section';
 import { AboutSection } from '@/components/about-section';
 import { Footer } from '@/components/footer';
 import { StatsSection } from '@/components/stats-section';
-import { EventsSection } from '@/components/events-section';
 import { GallerySection } from '@/components/gallery-section';
 import { ContactSection } from '@/components/contact-section';
 import { AnnouncementsSection } from '@/components/announcements-section';
@@ -17,7 +16,6 @@ export default function Home() {
         <AboutSection />
         <StatsSection />
         <AnnouncementsSection />
-        <EventsSection />
         <GallerySection />
         <ContactSection />
       </main>

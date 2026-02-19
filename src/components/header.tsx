@@ -19,7 +19,7 @@ export function Header() {
     { href: '/academics', label: 'Academics' },
     { href: '/faculty-and-staff', label: 'Faculty & Staff' },
     { href: '#apply-enroll', label: 'Apply & Enroll' },
-    { href: '#events', label: 'Events' },
+    { href: '/events', label: 'Events' },
     { href: '#campus-life', label: 'Campus Life' },
     { href: '#contact-form', label: 'Contact' },
   ];

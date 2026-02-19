@@ -15,7 +15,7 @@ export function GallerySection() {
     <section id="gallery" className="bg-white py-16 md:py-24">
       <div className="container mx-auto flex flex-col items-center gap-12 px-4">
         <Button asChild size="lg">
-          <Link href="#events">SEE ALL EVENTS</Link>
+          <Link href="/events">SEE ALL EVENTS</Link>
         </Button>
         <div className="w-full max-w-6xl">
             <div className="grid auto-rows-fr grid-cols-4 gap-4 aspect-[4/2.5]">
