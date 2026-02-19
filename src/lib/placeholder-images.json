@@ -95,6 +95,54 @@
       "description": "A diverse group of happy students sitting together outdoors",
       "imageUrl": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkaXZlcnNlJTIwc3R1ZGVudHN8ZW58MHx8fHwxNzE4MzA5NjMzfDA&ixlib=rb-4.0.3&q=80&w=1080",
       "imageHint": "student services"
+    },
+    {
+      "id": "campus-life-gallery-1",
+      "description": "Student using a laptop",
+      "imageUrl": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdHVkZW50JTIwbGFwdG9wfGVufDB8fHx8MTc3MTUzNDEzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "student laptop"
+    },
+    {
+      "id": "campus-life-gallery-2",
+      "description": "Close up of hands typing on a laptop",
+      "imageUrl": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdHVkZW50JTIwbGFwdG9wfGVufDB8fHx8MTc3MTUzNDEzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "typing laptop"
+    },
+    {
+      "id": "campus-life-gallery-3",
+      "description": "Student with a laptop on their lap",
+      "imageUrl": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdHVkZW50JTIwbGFwdG9wfGVufDB8fHx8MTc3MTUzNDEzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "student laptop"
+    },
+    {
+      "id": "campus-life-gallery-4",
+      "description": "Students walking on campus",
+      "imageUrl": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdHVkZW50JTIwY2FtcHVzfGVufDB8fHx8MTc3MTUzNDEzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "student campus"
+    },
+    {
+      "id": "disability-support",
+      "description": "Student in a wheelchair reaching for a book in the library",
+      "imageUrl": "https://images.unsplash.com/photo-1529156069898-fac519342c6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkaXNhYmlsaXR5JTIwc3VwcG9ydHxlbnwwfHx8fDE3NzE1MTI4ODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "disability support"
+    },
+    {
+      "id": "health-services",
+      "description": "Close-up of a doctor's hands with a stethoscope",
+      "imageUrl": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoZWFsdGglMjBzZXJ2aWNlc3xlbnwwfHx8fDE3NzE1MTI4ODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "health services"
+    },
+    {
+      "id": "psychological-services",
+      "description": "Two people in a counseling session",
+      "imageUrl": "https://images.unsplash.com/photo-1549488344-cbb6c34cf08b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwc3ljaG9sb2dpY2FsJTIwc2VydmljZXN8ZW58MHx8fHwxNzcxNTEyODgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "counseling session"
+    },
+    {
+      "id": "wellness-center",
+      "description": "Person lifting a dumbbell at a gym",
+      "imageUrl": "https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3ZWxsbmVzcyUyMGNlbnRlcnxlbnwwfHx8fDE3NzE1MTI4ODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wellness center"
     }
   ]
 }

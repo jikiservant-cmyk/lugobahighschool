@@ -203,19 +203,23 @@ export const STAFF_MEMBERS = [
 
 export const STUDENT_SERVICES = [
     {
-        title: "Career Center",
-        description: "This item is connected to a text field in your content collection. Double click to add your own content. Click the Content Manager icon on the add panel to your left."
+        title: "Disability Support",
+        description: "This item is connected to a text field in your database. Double click the dataset icon to add your own content. To manage all your collections, click the Data icon on the add panel to your left. In the Data Manager you can update your items, add new fields, create dynamic pages and more.",
+        imageId: "disability-support"
     },
     {
-        title: "College Life Office",
-        description: "This item is connected to a text field in your database. Double click the dataset icon to add your own content. To manage all your collections, click the Data icon on the add panel to your left. In the Data Manager you can"
+        title: "Health Services",
+        description: "This item is connected to a text field in your database. Double click the dataset icon to add your own content. Want to view and manage all your collections? Click the Data icon on the add panel to your left. In the Data Manager you can update your items, add new fields, create dynamic pages and more.",
+        imageId: "health-services"
     },
     {
-        title: "Cultural Events",
-        description: "This item is connected to a text field in your content collection. Double click to add your own content. Click the Content Manager icon on the add panel to your left."
+        title: "Psychological Services",
+        description: "This item is connected to a text field in your content collection. Double click to add your own content. Click the Content Manager icon on the add panel to your left.",
+        imageId: "psychological-services"
     },
     {
-        title: "Student Rights",
-        description: "This item is connected to a text field in your database. Double click the dataset icon to add your own content. Want to view and manage all your collections? Click the Data icon on the add panel to your left. In the Data"
+        title: "Wellness Center",
+        description: "This item is connected to a text field in your content collection. Double click to add your own content. Click the Content Manager icon on the add panel to your left.",
+        imageId: "wellness-center"
     }
 ];
