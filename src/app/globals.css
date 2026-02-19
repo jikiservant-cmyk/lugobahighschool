@@ -10,7 +10,7 @@
     --card-foreground: 0 0% 3.9%;
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 3.9%;
-    --primary: 0 72.2% 50.6%;
+    --primary: 0 84.2% 60.2%;
     --primary-foreground: 0 0% 98%;
     --secondary: 0 0% 96.1%;
     --secondary-foreground: 0 0% 9%;
@@ -22,7 +22,7 @@
     --destructive-foreground: 0 0% 98%;
     --border: 0 0% 89.8%;
     --input: 0 0% 89.8%;
-    --ring: 0 72.2% 50.6%;
+    --ring: 0 84.2% 60.2%;
     --radius: 0rem;
     --chart-1: 0 72% 51%;
     --chart-2: 0 84% 60%;
@@ -93,18 +93,6 @@
     animation: bounce-in 0.8s ease-out 0.5s forwards;
   }
 
-  /* 3. Link Underline Slide */
-  .animate-underline-slide {
-    background-image: linear-gradient(currentColor, currentColor);
-    background-position: 0% 100%;
-    background-repeat: no-repeat;
-    background-size: 0% 2px;
-    transition: background-size 0.6s ease-out 0.3s;
-  }
-  .animate-underline-slide.is-visible {
-    background-size: 100% 2px;
-  }
-
   /* 4. Text Highlight Sweep */
   .animate-highlight-sweep {
     background: linear-gradient(to right, hsl(var(--primary) / 0.2), hsl(var(--primary) / 0.2) 50%, transparent 50%);
@@ -127,5 +115,46 @@
   .animate-list-item-fade-up.is-visible {
     opacity: 1;
     transform: translateY(0);
+  }
+
+  /* Modern Nav Link Animations */
+  .modern-nav-link {
+    @apply relative px-1 py-2 text-foreground/70 transition-all duration-200 ease-in-out;
+    text-decoration: none;
+  }
+
+  .modern-nav-link:hover,
+  .modern-nav-link:focus-visible {
+    @apply text-primary scale-105 shadow-md;
+    outline: none;
+  }
+  
+  .modern-nav-link:focus-visible {
+    @apply ring-2 ring-ring ring-offset-2 ring-offset-background rounded-sm;
+  }
+
+  .modern-nav-link::after {
+    content: '';
+    @apply absolute bottom-1 left-0 w-full h-0.5 bg-primary;
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .modern-nav-link:hover::after,
+  .modern-nav-link:focus-visible::after {
+    transform: scaleX(1);
+  }
+
+  .modern-nav-link:active {
+    @apply scale-100 shadow-none;
+  }
+
+  .modern-nav-link.active-page {
+    @apply text-primary font-semibold;
+  }
+
+  .modern-nav-link.active-page::after {
+    transform: scaleX(1);
   }
 }
