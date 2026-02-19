@@ -41,7 +41,7 @@ function TeamSection() {
             Our Faculty Members
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
-            I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click "Edit Text" or double click me to add your own content and make changes to the font. I'm a great place for you to tell a story and let your users know a little more about you.
+            Our faculty is composed of passionate, dedicated educators who are experts in their fields. They are committed to providing a supportive and challenging learning environment that inspires students to pursue their passions and achieve their full potential.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
@@ -87,7 +87,7 @@ function StaffSection() {
             Our Staff Members
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
-            I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click "Edit Text" or double click me to add your own content and make changes to the font. I'm a great place for you to tell a story and let your users know a little more about you.
+            Our professional staff is the backbone of our school community, ensuring that everything runs smoothly. From admissions to student support, they are here to assist you and provide the resources you need for a successful academic journey.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">

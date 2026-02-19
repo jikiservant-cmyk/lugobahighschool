@@ -61,9 +61,7 @@ export function ContactSection() {
             </div>
           </div>
           <p className="text-lg text-muted-foreground max-w-md">
-            I'm a paragraph. Click here to add your own text and edit me. I'm a
-            great place for you to tell a story and let your users know a little
-            more about you.
+            We are here to help and answer any question you might have. We look forward to hearing from you. Fill out the form, and we'll be in touch as soon as possible.
           </p>
         </div>
         <div className="space-y-6">

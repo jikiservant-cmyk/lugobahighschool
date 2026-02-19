@@ -113,32 +113,32 @@ export const PROGRAMS = [
 export const ACADEMIC_OPTIONS = [
     {
       title: 'Online Education',
-      description: "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click \"Edit Text\" or double click me to add your own content and make changes to the font. I'm a great place for you to tell a story and let your users know a little more about you.",
+      description: "Experience our world-class education from anywhere. Our online programs offer flexibility without compromising on academic rigor, providing interactive classes and full access to our digital resources and dedicated faculty.",
       icon: 'Laptop'
     },
     {
       title: 'Degrees',
-      description: "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click \"Edit Text\" or double click me to add your own content and make changes to the font. I'm a great place for you to tell a story and let your users know a little more about you.",
+      description: "Pursue your academic ambitions with our comprehensive degree programs. We offer a wide range of majors and specializations designed to equip you with the critical knowledge and skills needed to succeed in your chosen career.",
       icon: 'GraduationCap'
     },
     {
       title: 'Certificates',
-      description: "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click \"Edit Text\" or double click me to add your own content and make changes to the font. I'm a great place for you to tell a story and let your users know a little more about you.",
+      description: "Enhance your professional skills and advance your career with our specialized certificate programs. These focused courses provide practical, hands-on training in high-demand fields, helping you achieve your goals quickly.",
       icon: 'Award'
     },
     {
       title: 'Transfer Opportunity',
-      description: "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click \"Edit Text\" or double click me to add your own content and make changes to the font. I'm a great place for you to tell a story and let your users know a little more about you.",
+      description: "Start your journey with us and seamlessly transfer to top universities. Our strong academic foundation and partnerships with leading institutions provide a clear pathway for students aiming for advanced degrees.",
       icon: 'Globe'
     },
     {
       title: 'Career Training',
-      description: "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click \"Edit Text\" or double click me to add your own content and make changes to the font. I'm a great place for you to tell a story and let your users know a little more about you.",
+      description: "Prepare for the workforce with our targeted career training programs. We combine expert instruction with real-world experience to give you a competitive edge in the job market and support your professional growth.",
       icon: 'Briefcase'
     },
     {
       title: 'Community Opportunities',
-      description: "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click \"Edit Text\" or double click me to add your own content and make changes to the font. I'm a great place for you to tell a story and let your users know a little more about you.",
+      description: "Engage with a vibrant and diverse community through our various clubs, events, and volunteer programs. We provide countless opportunities for students to connect, collaborate, and make a positive impact.",
       icon: 'MessageSquare'
     }
   ];

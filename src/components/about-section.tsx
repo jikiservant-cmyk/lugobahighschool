@@ -15,10 +15,7 @@ export function AboutSection() {
             Why st gyaviira high school?
           </h2>
           <p className="scroll-trigger animate-fade-in-up text-lg text-muted-foreground">
-            I'm a paragraph. Click here to add your own text and edit me. It's
-            easy. Just click "Edit Text" or double click me to add your own
-            content and make changes to the font. I'm a great place for you to
-            tell a story and let your users know a little more about you.
+            At St. Gyaviira High School, we are dedicated to fostering a vibrant learning community where students are empowered to achieve academic excellence and develop strong moral character. Our holistic approach to education combines rigorous academic programs with a rich array of extracurricular activities, ensuring that every student discovers their potential and prepares for a successful future.
           </p>
           <Button className="px-8 py-3 font-semibold" variant="default">
             READ MORE
