@@ -200,3 +200,22 @@ export const STAFF_MEMBERS = [
     { title: 'Information Officer', name: 'Mr. Lewis Ruiz', email: 'info@mysite.com' },
     { title: 'Administrative Support', name: 'Mr. Jack Rice', email: 'info@mysite.com' },
 ];
+
+export const STUDENT_SERVICES = [
+    {
+        title: "Career Center",
+        description: "This item is connected to a text field in your content collection. Double click to add your own content. Click the Content Manager icon on the add panel to your left."
+    },
+    {
+        title: "College Life Office",
+        description: "This item is connected to a text field in your database. Double click the dataset icon to add your own content. To manage all your collections, click the Data icon on the add panel to your left. In the Data Manager you can"
+    },
+    {
+        title: "Cultural Events",
+        description: "This item is connected to a text field in your content collection. Double click to add your own content. Click the Content Manager icon on the add panel to your left."
+    },
+    {
+        title: "Student Rights",
+        description: "This item is connected to a text field in your database. Double click the dataset icon to add your own content. Want to view and manage all your collections? Click the Data icon on the add panel to your left. In the Data"
+    }
+];
