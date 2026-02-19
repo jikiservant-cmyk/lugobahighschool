@@ -7,7 +7,6 @@ import { EventsSection } from '@/components/events-section';
 import { GallerySection } from '@/components/gallery-section';
 import { ContactSection } from '@/components/contact-section';
 import { AnnouncementsSection } from '@/components/announcements-section';
-import { AiSuggestionTool } from '@/components/ai-suggestion-tool';
 
 export default function Home() {
   return (
@@ -20,7 +19,6 @@ export default function Home() {
         <AnnouncementsSection />
         <EventsSection />
         <GallerySection />
-        <AiSuggestionTool />
         <ContactSection />
       </main>
       <Footer />

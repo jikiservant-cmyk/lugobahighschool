@@ -24,7 +24,7 @@ export function HeroSection() {
           Spring 2035 Applications Are Now Open
         </h2>
         <div className="mt-8">
-          <Link href="#ai-suggester">
+          <Link href="#contact-form">
             <Button size="lg" className="scroll-trigger animate-bounce-in">APPLY TODAY</Button>
           </Link>
         </div>
