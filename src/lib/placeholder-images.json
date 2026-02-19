@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "school-hero",
+      "description": "A modern school building under a clear blue sky",
+      "imageUrl": "https://images.unsplash.com/photo-1764885518262-b9b274645ff8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb2Rlcm4lMjBzY2hvb2x8ZW58MHx8fHwxNzcxNDg2NTA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern school"
+    }
+  ]
 }
