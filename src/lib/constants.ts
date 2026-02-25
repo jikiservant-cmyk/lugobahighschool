@@ -1,17 +1,17 @@
 export const ABOUT_US_CONTENT = {
     history: {
         title: "Our History",
-        description: "Founded in 1980, Nkoowe High School has been a beacon of knowledge and character development for over four decades. Our journey started with a small group of dedicated educators and a vision to provide quality education to the community. Over the years, we have grown into a leading institution, known for our academic excellence and commitment to nurturing well-rounded individuals.",
+        description: "Nkoowe High School (NHS) is a mixed secondary school located along Hoima Main Road in the Wakiso District of Uganda. We provide both Ordinary ('O') and Advanced ('A') level education to a student body of over 650. Our school was founded with a mission to support students in need.",
         icon: "History"
     },
     mission: {
         title: "Our Mission",
-        description: "To empower students with the knowledge, skills, and values to excel in a dynamic world. We are dedicated to fostering a learning environment that encourages critical thinking, creativity, and a lifelong passion for learning. We strive to create responsible citizens who contribute positively to society.",
+        description: "Our mission is to provide holistic support to our students, covering not just education but also essential needs like food, medicine, and accommodation. We are committed to empowering students from all backgrounds to achieve academic excellence and develop strong character, preparing them for a successful future.",
         icon: "Goal"
     },
     values: {
         title: "Our Values",
-        description: "We are guided by the principles of Integrity, Excellence, and Respect. We believe in upholding the highest ethical standards, pursuing excellence in all our endeavors, and fostering a community where every individual is treated with dignity and respect. These values form the foundation of our identity.",
+        description: "As a member of the Christian Ministry Alliance, our values are rooted in compassion, community, and service. We believe in providing a supportive and nurturing environment where every student can thrive. We are currently running projects to construct additional classroom blocks to further our commitment to quality education.",
         icon: "Gem"
     }
 }
@@ -42,7 +42,7 @@ export const FOOTER_CONTACTS = [
 export const STATS = [
     { label: "Student Teacher Ratio", value: "15:1" },
     { label: "Job Placement", value: "95%" },
-    { label: "Graduate Students", value: "1M" },
+    { label: "Students", value: "650+" },
     { label: "Degree Transfer", value: "100K" }
 ];
 
@@ -204,22 +204,22 @@ export const STAFF_MEMBERS = [
 export const STUDENT_SERVICES = [
     {
         title: "Disability Support",
-        description: "This item is connected to a text field in your database. Double click the dataset icon to add your own content. To manage all your collections, click the Data icon on the add panel to your left. In the Data Manager you can update your items, add new fields, create dynamic pages and more.",
+        description: "We provide comprehensive support for students with disabilities, ensuring they have equal access to all academic and extracurricular activities. Our services include academic accommodations, assistive technology, and personalized support plans to help every student succeed.",
         imageId: "disability-support"
     },
     {
         title: "Health Services",
-        description: "This item is connected to a text field in your database. Double click the dataset icon to add your own content. Want to view and manage all your collections? Click the Data icon on the add panel to your left. In the Data Manager you can update your items, add new fields, create dynamic pages and more.",
+        description: "Our on-campus health clinic offers a range of medical services to ensure the well-being of our students. From routine check-ups to urgent care, our dedicated medical staff is here to provide confidential and compassionate care, promoting a healthy campus community.",
         imageId: "health-services"
     },
     {
         title: "Psychological Services",
-        description: "This item is connected to a text field in your content collection. Double click to add your own content. Click the Content Manager icon on the add panel to your left.",
+        description: "We offer confidential counseling and mental health services to support students' emotional well-being. Our licensed therapists provide a safe space to address personal challenges, stress, and academic pressures, helping students build resilience and thrive.",
         imageId: "psychological-services"
     },
     {
         title: "Wellness Center",
-        description: "This item is connected to a text field in your content collection. Double click to add your own content. Click the Content Manager icon on the add panel to your left.",
+        description: "Our Wellness Center promotes a holistic approach to student well-being, offering programs and resources for physical, mental, and emotional health. From fitness classes to mindfulness workshops, we empower students to lead balanced and healthy lives.",
         imageId: "wellness-center"
     }
 ];

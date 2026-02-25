@@ -15,7 +15,7 @@ export function AboutSection() {
             Why nkoowe high school?
           </h2>
           <p className="scroll-trigger animate-fade-in-up text-lg text-muted-foreground">
-            At Nkoowe High School, we are dedicated to fostering a vibrant learning community where students are empowered to achieve academic excellence and develop strong moral character. Our holistic approach to education combines rigorous academic programs with a rich array of extracurricular activities, ensuring that every student discovers their potential and prepares for a successful future.
+            Located in the Wakiso District of Uganda, Nkoowe High School (NHS) is a mixed secondary school providing "O" and "A" level education to over 650 students. We are dedicated to fostering a vibrant learning community where students are empowered to achieve academic excellence. Our focus is on providing holistic support to students in need, with services covering education, food, medicine, and accommodation. As a proud member of the Christian Ministry Alliance, we are committed to nurturing well-rounded individuals prepared for a successful future.
           </p>
           <Button className="px-8 py-3 font-semibold" variant="default">
             READ MORE
