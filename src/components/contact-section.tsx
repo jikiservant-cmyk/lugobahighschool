@@ -49,7 +49,17 @@ export function ContactSection() {
     <section id="contact-form" className="py-16 md:py-24 bg-white">
       <div className="container mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 px-4 items-center">
         <div className="space-y-6">
-          <SchoolLogo className="h-32 w-auto" />
+          <div className="flex items-center gap-4">
+            <SchoolLogo className="h-24 w-auto" />
+            <div>
+              <h3 className="font-headline text-2xl font-bold uppercase text-primary">
+                Nkoowe High School
+              </h3>
+              <p className="text-sm font-medium text-muted-foreground">
+                Determined to Succeed
+              </p>
+            </div>
+          </div>
           <p className="text-lg text-muted-foreground max-w-md">
             We are here to help and answer any question you might have. We look forward to hearing from you. Fill out the form, and we'll be in touch as soon as possible.
           </p>

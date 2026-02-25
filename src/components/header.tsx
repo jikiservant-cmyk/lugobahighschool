@@ -20,8 +20,13 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-t-4 border-primary bg-card/95 backdrop-blur-sm">
       <div className="container mx-auto flex h-20 items-center justify-between px-4 sm:px-6 lg:px-8">
-        <Link href="/" className="flex items-center">
+        <Link href="/" className="flex items-center gap-3">
           <SchoolLogo className="h-16 w-auto" />
+          <div className="hidden flex-col sm:flex">
+            <span className="font-headline text-xl font-bold uppercase leading-tight text-primary">
+              Nkoowe High School
+            </span>
+          </div>
         </Link>
         <nav className="hidden items-center gap-6 text-sm md:flex">
           {NAV_LINKS.map((link) => {
