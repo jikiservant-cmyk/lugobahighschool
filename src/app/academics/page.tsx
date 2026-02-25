@@ -177,10 +177,14 @@ function AcademicOptionsSection() {
           </h2>
         </div>
         <div className="grid grid-cols-1 gap-x-12 gap-y-16 md:grid-cols-3">
-          {ACADEMIC_OPTIONS.map((option) => {
+          {ACADEMIC_OPTIONS.map((option, index) => {
             const Icon = iconMap[option.icon];
             return (
-              <div key={option.title} className="flex items-start gap-4">
+              <div
+                key={option.title}
+                className="scroll-trigger animate-staggered-bounce-in flex items-start gap-4"
+                style={{ animationDelay: `${index * 100}ms` }}
+              >
                 {Icon && (
                   <div className="mt-1">
                     <Icon className="h-7 w-7 text-destructive" />

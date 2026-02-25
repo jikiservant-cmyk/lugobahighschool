@@ -93,6 +93,14 @@
     animation: bounce-in 0.8s ease-out 0.5s forwards;
   }
 
+  /* 3. Staggered Bounce-In Animation */
+  .animate-staggered-bounce-in {
+    opacity: 0;
+  }
+  .animate-staggered-bounce-in.is-visible {
+    animation: bounce-in 0.8s ease-out forwards;
+  }
+
   /* 4. Text Highlight Sweep */
   .animate-highlight-sweep {
     background: linear-gradient(to right, hsl(var(--primary) / 0.2), hsl(var(--primary) / 0.2) 50%, transparent 50%);
