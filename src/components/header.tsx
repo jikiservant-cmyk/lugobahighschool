@@ -22,8 +22,8 @@ export function Header() {
       <div className="container mx-auto flex h-20 items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link href="/" className="flex items-center gap-3">
           <SchoolLogo className="h-16 w-auto" />
-          <div className="hidden flex-col sm:flex">
-            <span className="font-headline text-xl font-bold uppercase leading-tight text-primary">
+          <div className="flex flex-col">
+            <span className="font-headline text-lg sm:text-xl font-bold uppercase leading-tight text-primary">
               Nkoowe High School
             </span>
           </div>
