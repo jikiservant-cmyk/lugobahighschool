@@ -1,6 +1,6 @@
 'use client';
 
-import { Menu, Shield } from 'lucide-react';
+import { Menu } from 'lucide-react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { cn } from '@/lib/utils';
@@ -11,6 +11,7 @@ import {
   SheetTrigger,
   SheetClose,
 } from '@/components/ui/sheet';
+import { SchoolLogo } from './school-logo';
 
 export function Header() {
   const pathname = usePathname();
@@ -27,16 +28,8 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-t-4 border-primary bg-card/95 backdrop-blur-sm">
       <div className="container mx-auto flex h-20 items-center justify-between px-4 sm:px-6 lg:px-8">
-        <Link href="/" className="flex items-center gap-3">
-          <Shield className="h-10 w-10 text-foreground" />
-          <div>
-            <h1 className="text-sm font-bold uppercase tracking-tight text-foreground">
-              NKOOWE
-            </h1>
-            <p className="text-xs font-medium uppercase tracking-wider text-foreground/70">
-              HIGH SCHOOL
-            </p>
-          </div>
+        <Link href="/" className="flex items-center">
+          <SchoolLogo className="h-16 w-auto" />
         </Link>
         <nav className="hidden items-center gap-6 text-sm md:flex">
           {navLinks.map((link) => {
@@ -66,16 +59,8 @@ export function Header() {
             </SheetTrigger>
             <SheetContent side="left">
               <div className="flex flex-col gap-6 p-6">
-                <Link href="/" className="flex items-center gap-3">
-                  <Shield className="h-10 w-10 text-foreground" />
-                  <div>
-                    <h1 className="text-sm font-bold uppercase tracking-tight text-foreground">
-                      NKOOWE
-                    </h1>
-                    <p className="text-xs font-medium uppercase tracking-wider text-foreground/70">
-                      HIGH SCHOOL
-                    </p>
-                  </div>
+                <Link href="/" className="flex items-center">
+                  <SchoolLogo className="h-16 w-auto" />
                 </Link>
                 <nav className="mt-8 flex flex-col gap-4">
                   {navLinks.map((link) => (

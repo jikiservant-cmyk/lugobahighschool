@@ -13,8 +13,8 @@ import {
   FormLabel,
   FormMessage,
 } from '@/components/ui/form';
-import { Shield } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
+import { SchoolLogo } from './school-logo';
 
 const formSchema = z.object({
   firstName: z.string().min(1, { message: 'First name is required.' }),
@@ -48,18 +48,8 @@ export function ContactSection() {
   return (
     <section id="contact-form" className="py-16 md:py-24 bg-white">
       <div className="container mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 px-4 items-center">
-        <div className="space-y-4">
-          <div className="flex items-center gap-3">
-            <Shield className="h-10 w-10 text-foreground" />
-            <div>
-              <h2 className="text-xl font-bold uppercase tracking-tight text-foreground">
-                NKOOWE
-              </h2>
-              <p className="text-sm font-medium uppercase tracking-wider text-foreground/70">
-                HIGH SCHOOL
-              </p>
-            </div>
-          </div>
+        <div className="space-y-6">
+          <SchoolLogo className="h-32 w-auto" />
           <p className="text-lg text-muted-foreground max-w-md">
             We are here to help and answer any question you might have. We look forward to hearing from you. Fill out the form, and we'll be in touch as soon as possible.
           </p>
