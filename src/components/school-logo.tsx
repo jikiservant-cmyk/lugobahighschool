@@ -9,13 +9,15 @@ export const SchoolLogo = ({
   ...props
 }: React.HTMLAttributes<HTMLDivElement>) => {
   return (
-    <div className={cn('relative', className)} {...props}>
+    <div className={cn('', className)} {...props}>
       <Image
         src="/images/Untitled (2).png"
         alt="Nkoowe High School Logo"
-        fill
-        className="object-contain"
-        sizes="128px"
+        width={128}
+        height={128}
+        className="h-full w-auto object-contain"
+        sizes="(max-height: 80px) 64px, 128px"
+        priority
       />
     </div>
   );
