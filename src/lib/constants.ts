@@ -1,7 +1,7 @@
 export const ABOUT_US_CONTENT = {
     history: {
         title: "Our History",
-        description: "Founded in 1980, St. Gyaviira High School has been a beacon of knowledge and character development for over four decades. Our journey started with a small group of dedicated educators and a vision to provide quality education to the community. Over the years, we have grown into a leading institution, known for our academic excellence and commitment to nurturing well-rounded individuals.",
+        description: "Founded in 1980, Nkoowe High School has been a beacon of knowledge and character development for over four decades. Our journey started with a small group of dedicated educators and a vision to provide quality education to the community. Over the years, we have grown into a leading institution, known for our academic excellence and commitment to nurturing well-rounded individuals.",
         icon: "History"
     },
     mission: {
@@ -50,12 +50,12 @@ export const EVENTS = [
     {
         date: "Thu, 19 Mar",
         title: "Science Exploration Workshop",
-        location: "St. Gyaviira High School Science Lab"
+        location: "Nkoowe High School Science Lab"
     },
     {
         date: "Fri, 27 Mar",
         title: "Annual Music Fest Extravaganza",
-        location: "St. Gyaviira High School Gymnasium"
+        location: "Nkoowe High School Gymnasium"
     },
     {
         date: "Tue, 07 Apr",

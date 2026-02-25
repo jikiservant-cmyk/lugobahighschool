@@ -30,7 +30,7 @@ export function Footer() {
 
         <div className="mt-12 border-t border-primary-foreground/20 pt-8 text-center text-sm text-primary-foreground/70">
           <p>
-            &copy; {currentYear} by St. Gyaviira High School.
+            &copy; {currentYear} by Nkoowe High School.
           </p>
         </div>
       </div>

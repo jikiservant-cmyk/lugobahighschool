@@ -31,7 +31,7 @@ export function Header() {
           <Shield className="h-10 w-10 text-foreground" />
           <div>
             <h1 className="text-sm font-bold uppercase tracking-tight text-foreground">
-              ST GYAVIIRA
+              NKOOWE
             </h1>
             <p className="text-xs font-medium uppercase tracking-wider text-foreground/70">
               HIGH SCHOOL
@@ -70,7 +70,7 @@ export function Header() {
                   <Shield className="h-10 w-10 text-foreground" />
                   <div>
                     <h1 className="text-sm font-bold uppercase tracking-tight text-foreground">
-                      ST GYAVIIRA
+                      NKOOWE
                     </h1>
                     <p className="text-xs font-medium uppercase tracking-wider text-foreground/70">
                       HIGH SCHOOL

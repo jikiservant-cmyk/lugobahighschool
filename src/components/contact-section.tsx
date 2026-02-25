@@ -53,7 +53,7 @@ export function ContactSection() {
             <Shield className="h-10 w-10 text-foreground" />
             <div>
               <h2 className="text-xl font-bold uppercase tracking-tight text-foreground">
-                ST GYAVIIRA
+                NKOOWE
               </h2>
               <p className="text-sm font-medium uppercase tracking-wider text-foreground/70">
                 HIGH SCHOOL

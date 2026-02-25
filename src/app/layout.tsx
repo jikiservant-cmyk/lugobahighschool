@@ -4,8 +4,8 @@ import { Toaster } from '@/components/ui/toaster';
 import { ScrollAnimator } from '@/components/scroll-animator';
 
 export const metadata: Metadata = {
-  title: 'St. Gyaviira High School',
-  description: 'Official website for St. Gyaviira High School',
+  title: 'Nkoowe High School',
+  description: 'Official website for Nkoowe High School',
   icons: {
     icon: '/favicon.ico',
   },

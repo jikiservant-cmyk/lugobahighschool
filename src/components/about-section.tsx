@@ -12,10 +12,10 @@ export function AboutSection() {
       <div className="container mx-auto grid grid-cols-1 items-center gap-12 px-4 md:grid-cols-2 lg:gap-20">
         <div className="space-y-5">
           <h2 className="font-headline text-4xl font-bold text-foreground uppercase tracking-wider">
-            Why st gyaviira high school?
+            Why nkoowe high school?
           </h2>
           <p className="scroll-trigger animate-fade-in-up text-lg text-muted-foreground">
-            At St. Gyaviira High School, we are dedicated to fostering a vibrant learning community where students are empowered to achieve academic excellence and develop strong moral character. Our holistic approach to education combines rigorous academic programs with a rich array of extracurricular activities, ensuring that every student discovers their potential and prepares for a successful future.
+            At Nkoowe High School, we are dedicated to fostering a vibrant learning community where students are empowered to achieve academic excellence and develop strong moral character. Our holistic approach to education combines rigorous academic programs with a rich array of extracurricular activities, ensuring that every student discovers their potential and prepares for a successful future.
           </p>
           <Button className="px-8 py-3 font-semibold" variant="default">
             READ MORE
