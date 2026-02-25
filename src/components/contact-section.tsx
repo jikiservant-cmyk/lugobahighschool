@@ -51,11 +51,14 @@ export function ContactSection() {
         <div className="space-y-6">
           <div className="flex items-center gap-4">
             <SchoolLogo className="h-24 w-auto" />
-            <div>
-              <h3 className="font-headline text-2xl font-bold uppercase text-primary">
-                Nkoowe High School
-              </h3>
-              <p className="text-sm font-medium text-muted-foreground">
+            <div className="flex flex-col">
+              <span className="font-body text-2xl font-bold uppercase leading-none text-foreground">
+                Nkoowe
+              </span>
+              <span className="text-sm font-light uppercase tracking-wider text-muted-foreground">
+                High School
+              </span>
+              <p className="mt-2 text-sm font-medium text-muted-foreground">
                 Determined to Succeed
               </p>
             </div>
