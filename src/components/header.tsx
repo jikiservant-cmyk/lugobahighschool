@@ -12,18 +12,10 @@ import {
   SheetClose,
 } from '@/components/ui/sheet';
 import { SchoolLogo } from './school-logo';
+import { NAV_LINKS } from '@/lib/constants';
 
 export function Header() {
   const pathname = usePathname();
-  const navLinks = [
-    { href: '/', label: 'Home' },
-    { href: '/academics', label: 'Academics' },
-    { href: '/faculty-and-staff', label: 'Faculty & Staff' },
-    { href: '#apply-enroll', label: 'Apply & Enroll' },
-    { href: '/events', label: 'Events' },
-    { href: '/campus-life', label: 'Campus Life' },
-    { href: '#contact-form', label: 'Contact' },
-  ];
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-t-4 border-primary bg-card/95 backdrop-blur-sm">
@@ -32,7 +24,7 @@ export function Header() {
           <SchoolLogo className="h-16 w-auto" />
         </Link>
         <nav className="hidden items-center gap-6 text-sm md:flex">
-          {navLinks.map((link) => {
+          {NAV_LINKS.map((link) => {
             const isActive = pathname === link.href;
             return (
               <Link
@@ -41,7 +33,7 @@ export function Header() {
                 className={cn(
                   'modern-nav-link',
                   { 'active-page': isActive },
-                  { 'cta-link': link.label === 'Apply & Enroll' }
+                  { 'cta-link': link.cta }
                 )}
               >
                 {link.label}
@@ -63,7 +55,7 @@ export function Header() {
                   <SchoolLogo className="h-16 w-auto" />
                 </Link>
                 <nav className="mt-8 flex flex-col gap-4">
-                  {navLinks.map((link) => (
+                  {NAV_LINKS.map((link) => (
                     <SheetClose asChild key={link.label}>
                       <Link
                         href={link.href}
@@ -71,7 +63,7 @@ export function Header() {
                           'text-lg font-medium text-foreground/80 transition-colors hover:text-primary',
                           {
                             'text-destructive hover:text-destructive/80':
-                              link.label === 'Apply & Enroll',
+                              link.cta,
                           }
                         )}
                       >

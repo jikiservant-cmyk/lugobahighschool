@@ -1,3 +1,19 @@
+export const NAV_LINKS = [
+    { href: '/', label: 'Home' },
+    { href: '/academics', label: 'Academics' },
+    { href: '/faculty-and-staff', label: 'Faculty & Staff' },
+    { href: '#apply-enroll', label: 'Apply & Enroll', cta: true },
+    { href: '/events', label: 'Events' },
+    { href: '/campus-life', label: 'Campus Life' },
+    { href: '#contact-form', label: 'Contact' },
+];
+
+export const SOCIAL_LINKS = [
+    { name: 'Facebook', href: '#', icon: 'Facebook' },
+    { name: 'Twitter', href: '#', icon: 'Twitter' },
+    { name: 'Instagram', href: '#', icon: 'Instagram' },
+];
+
 export const ABOUT_US_CONTENT = {
     history: {
         title: "Our History",
