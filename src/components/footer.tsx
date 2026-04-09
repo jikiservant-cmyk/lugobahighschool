@@ -24,7 +24,7 @@ export function Footer() {
               <SchoolLogo className="h-28 w-auto" />
             </Link>
             <p className="max-w-sm text-primary-foreground/80">
-              Nkoowe High School (NHS) is a mixed secondary school dedicated to fostering a vibrant learning community where students are empowered to achieve academic excellence.
+              Lugoba High School (LHS) is a mixed secondary school dedicated to fostering a vibrant learning community where students are empowered to achieve academic excellence.
             </p>
             <div className="flex space-x-4">
               {SOCIAL_LINKS.map((social) => {
@@ -90,7 +90,7 @@ export function Footer() {
                 <li>Hoima Main Road,</li>
                 <li>Wakiso District, Uganda</li>
                 <li className="pt-2">
-                  <a href="mailto:info@nkoowehigh.com" className="transition-colors hover:text-primary-foreground hover:underline underline-offset-4">info@nkoowehigh.com</a>
+                  <a href="mailto:info@lugobahigh.com" className="transition-colors hover:text-primary-foreground hover:underline underline-offset-4">info@lugobahigh.com</a>
                 </li>
                 <li>Tel: 123-456-7890</li>
               </ul>
@@ -99,7 +99,7 @@ export function Footer() {
         </div>
 
         <div className="mt-12 border-t border-primary-foreground/20 pt-8 text-center text-sm text-primary-foreground/70">
-          <p>&copy; {currentYear} Nkoowe High School. All Rights Reserved.</p>
+          <p>&copy; {currentYear} Lugoba High School. All Rights Reserved.</p>
         </div>
       </div>
     </footer>

@@ -4,8 +4,8 @@ import { Toaster } from '@/components/ui/toaster';
 import { ScrollAnimator } from '@/components/scroll-animator';
 
 export const metadata: Metadata = {
-  title: 'Nkoowe High School',
-  description: 'Nkoowe High School is a mixed secondary school in Wakiso District, Uganda, providing O and A level education to over 650 students with a focus on holistic support.',
+  title: 'Lugoba High School',
+  description: 'Lugoba High School is a mixed secondary school in Wakiso District, Uganda, providing O and A level education to over 650 students with a focus on holistic support.',
   icons: {
     icon: '/favicon.ico',
   },

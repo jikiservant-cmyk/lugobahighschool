@@ -17,7 +17,7 @@ export const SOCIAL_LINKS = [
 export const ABOUT_US_CONTENT = {
     history: {
         title: "Our History",
-        description: "Nkoowe High School (NHS) is a mixed secondary school located along Hoima Main Road in the Wakiso District of Uganda. We provide both Ordinary ('O') and Advanced ('A') level education to a student body of over 650. Our school was founded with a mission to support students in need.",
+        description: "Lugoba High School (LHS) is a mixed secondary school located along Hoima Main Road in the Wakiso District of Uganda. We provide both Ordinary ('O') and Advanced ('A') level education to a student body of over 650. Our school was founded with a mission to support students in need.",
         icon: "History"
     },
     mission: {
@@ -35,22 +35,22 @@ export const ABOUT_US_CONTENT = {
 export const FOOTER_CONTACTS = [
     {
         title: "Registration Office",
-        email: "info@mysite.com",
+        email: "info@lugobahigh.com",
         tel: "Tel: 123-456-7890",
     },
     {
         title: "Admissions Office",
-        email: "info@mysite.com",
+        email: "info@lugobahigh.com",
         tel: "Tel: 123-456-7890",
     },
     {
         title: "Financial Aid Office",
-        email: "info@mysite.com",
+        email: "info@lugobahigh.com",
         tel: "Tel: 123-456-7890",
     },
     {
         title: "International Office",
-        email: "info@mysite.com",
+        email: "info@lugobahigh.com",
         tel: "Tel: 123-456-7890",
     }
 ];
@@ -66,12 +66,12 @@ export const EVENTS = [
     {
         date: "Thu, 19 Mar",
         title: "Science Exploration Workshop",
-        location: "Nkoowe High School Science Lab"
+        location: "Lugoba High School Science Lab"
     },
     {
         date: "Fri, 27 Mar",
         title: "Annual Music Fest Extravaganza",
-        location: "Nkoowe High School Gymnasium"
+        location: "Lugoba High School Gymnasium"
     },
     {
         date: "Tue, 07 Apr",
@@ -205,16 +205,16 @@ export const FACULTY_STAFF = [
 ];
 
 export const STAFF_MEMBERS = [
-    { title: 'Academic Coordinator', name: 'Ms. Karen Roberts', email: 'info@mysite.com' },
-    { title: 'Admissions Recruiter', name: 'Mr. Gordon Barton', email: 'info@mysite.com' },
-    { title: 'Financial Aid Specialist', name: 'Ms. Rose Garcia', email: 'info@mysite.com' },
-    { title: 'International Student Services', name: 'Ms. Catherine Rivera', email: 'info@mysite.com' },
-    { title: 'Systems Administrator', name: 'Ms. Irene Sanders', email: 'info@mysite.com' },
-    { title: 'Information Technology Support', name: 'Mr. Charles Rodriguez', email: 'info@mysite.com' },
-    { title: 'Educational Support Services', name: 'Ms. Patricia', email: 'info@mysite.com' },
-    { title: 'Scholarship Programs', name: 'Mr. Jimmy Cain', email: 'info@mysite.com' },
-    { title: 'Information Officer', name: 'Mr. Lewis Ruiz', email: 'info@mysite.com' },
-    { title: 'Administrative Support', name: 'Mr. Jack Rice', email: 'info@mysite.com' },
+    { title: 'Academic Coordinator', name: 'Ms. Karen Roberts', email: 'info@lugobahigh.com' },
+    { title: 'Admissions Recruiter', name: 'Mr. Gordon Barton', email: 'info@lugobahigh.com' },
+    { title: 'Financial Aid Specialist', name: 'Ms. Rose Garcia', email: 'info@lugobahigh.com' },
+    { title: 'International Student Services', name: 'Ms. Catherine Rivera', email: 'info@lugobahigh.com' },
+    { title: 'Systems Administrator', name: 'Ms. Irene Sanders', email: 'info@lugobahigh.com' },
+    { title: 'Information Technology Support', name: 'Mr. Charles Rodriguez', email: 'info@lugobahigh.com' },
+    { title: 'Educational Support Services', name: 'Ms. Patricia', email: 'info@lugobahigh.com' },
+    { title: 'Scholarship Programs', name: 'Mr. Jimmy Cain', email: 'info@lugobahigh.com' },
+    { title: 'Information Officer', name: 'Mr. Lewis Ruiz', email: 'info@lugobahigh.com' },
+    { title: 'Administrative Support', name: 'Mr. Jack Rice', email: 'info@lugobahigh.com' },
 ];
 
 export const STUDENT_SERVICES = [

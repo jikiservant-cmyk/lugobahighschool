@@ -24,7 +24,7 @@ export function Header() {
           <SchoolLogo className="h-16 w-auto" />
           <div className="flex flex-col justify-center">
             <span className="font-body text-lg font-bold uppercase leading-none text-foreground sm:text-xl">
-              Nkoowe
+              Lugoba
             </span>
             <span className="text-xs font-light uppercase tracking-wider text-muted-foreground sm:text-sm">
               High School

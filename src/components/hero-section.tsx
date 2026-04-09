@@ -24,7 +24,7 @@ export function HeroSection() {
           Welcome to
         </h3>
         <h2 className="scroll-trigger animate-highlight-sweep max-w-4xl text-4xl font-extrabold tracking-tight drop-shadow-lg font-headline md:text-7xl">
-          Nkoowe High School
+          Lugoba High School
         </h2>
         <div className="mt-8">
           <Link href="#contact-form">

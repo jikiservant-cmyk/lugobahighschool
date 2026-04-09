@@ -12,10 +12,10 @@ export function AboutSection() {
       <div className="container mx-auto grid grid-cols-1 items-center gap-12 px-4 md:grid-cols-2 lg:gap-20">
         <div className="space-y-5">
           <h2 className="font-headline text-4xl font-bold text-foreground uppercase tracking-wider">
-            Why nkoowe high school?
+            Why lugoba high school?
           </h2>
           <p className="scroll-trigger animate-fade-in-up text-lg text-muted-foreground">
-            Located in the Wakiso District of Uganda, Nkoowe High School (NHS) is a mixed secondary school providing "O" and "A" level education to over 650 students. We are dedicated to fostering a vibrant learning community where students are empowered to achieve academic excellence. Our focus is on providing holistic support to students in need, with services covering education, food, medicine, and accommodation. As a proud member of the Christian Ministry Alliance, we are committed to nurturing well-rounded individuals prepared for a successful future.
+            Located in the Wakiso District of Uganda, Lugoba High School (LHS) is a mixed secondary school providing "O" and "A" level education to over 650 students. We are dedicated to fostering a vibrant learning community where students are empowered to achieve academic excellence. Our focus is on providing holistic support to students in need, with services covering education, food, medicine, and accommodation. As a proud member of the Christian Ministry Alliance, we are committed to nurturing well-rounded individuals prepared for a successful future.
           </p>
           <Button className="px-8 py-3 font-semibold" variant="default">
             READ MORE

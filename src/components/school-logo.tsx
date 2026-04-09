@@ -12,7 +12,7 @@ export const SchoolLogo = ({
     <div className={cn('', className)} {...props}>
       <Image
         src="/images/Untitled (2).png"
-        alt="Nkoowe High School Logo"
+        alt="Lugoba High School Logo"
         width={128}
         height={128}
         className="h-full w-auto object-contain"

@@ -53,7 +53,7 @@ export function ContactSection() {
             <SchoolLogo className="h-24 w-auto" />
             <div className="flex flex-col">
               <span className="font-body text-2xl font-bold uppercase leading-none text-foreground">
-                Nkoowe
+                Lugoba
               </span>
               <span className="text-sm font-light uppercase tracking-wider text-muted-foreground">
                 High School
